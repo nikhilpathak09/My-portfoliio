@@ -18,7 +18,7 @@ A high-performance personal portfolio website built with **React**, **Vite**, an
   - **JavaScript Lab Suite**: 15+ Advanced Interactive Lab Modules ([GitHub](https://github.com/TechbyNikhil/JavaScript-assignment))
   - **Smart IoT Security & Automation**: Winner of IoT Wars & Top 10 Inverthon Finalist
 - **Milestones & Achievements**: Detailed timeline of competitions, awards, and cloud immersions.
-- **Contact & Connect**: Direct contact card with one-click copy-to-clipboard email, live phone, location, and social links (GitHub, LinkedIn, LeetCode, X/Twitter, Instagram).
+- **Contact & Connect**: Direct contact card with one-click copy-to-clipboard email, live phone, location, and social links (GitHub, LinkedIn, LeetCode, X/Twitter, Instagram)...
 
 ---
 
