@@ -1,6 +1,6 @@
  # Nikhil Pathak — Personal Portfolio Website 🚀
 
-A high-performance personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**, designed in a striking fiery orange & dark obsidian aesthetic.
+A high-performance personal portfolio website built with **React**, **Vite**, and **Tailwind CSS**, designed in a striking fiery orange & dark obsidian aesthetic..
 
 ![Portfolio Preview](./my-project/src/assets/nikhil-hero.jpg)
 
