@@ -136,7 +136,7 @@ const Projects = () => {
               rel="noopener noreferrer"
               className="text-[#ff5722] hover:underline font-semibold"
             >
-              @TechbyNikhil
+              @nikhilpathak09
             </a>
             ), showcasing full-stack applications, interactive tools, and algorithms.
           </p>
