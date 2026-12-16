@@ -284,7 +284,7 @@ const Projects = () => {
           </div>
 
           <a
-            href="https://github.com/TechbyNikhil"
+            href="https://github.com/nikhilpathak09"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-[#ff5722] hover:bg-[#ff6b35] text-white font-bold text-sm px-7 py-3.5 rounded-full transition-all duration-300 shadow-xl shadow-[#ff5722]/30 hover:scale-105 shrink-0"
