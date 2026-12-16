@@ -47,8 +47,8 @@ const Projects = () => {
       description:
         "Modern full-stack e-commerce web platform architected with a React 19 + Tailwind v4 storefront and a Node.js / Express backend with MongoDB (Mongoose), JWT user authentication, cart management, and REST APIs.",
       tech: ["React 19", "Node.js", "Express", "MongoDB", "JWT", "Tailwind v4"],
-      github: "https://github.com/TechbyNikhil/E-Commerce-ShopSphere",
-      live: "https://github.com/TechbyNikhil/E-Commerce-ShopSphere",
+      github: "https://github.com/nikhilpathak09/E-Commerce-ShopSphere",
+      live: "https://github.com/nikhilpathak09/E-Commerce-ShopSphere",
     },
     {
       id: "03",
