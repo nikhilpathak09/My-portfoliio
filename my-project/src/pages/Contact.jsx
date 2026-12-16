@@ -152,7 +152,7 @@ const Contact = () => {
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                 <a
-                  href="https://github.com/TechbyNikhil"
+                  href="https://github.com/nikhilpathak09"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 p-2.5 rounded-xl bg-white/[0.03] border border-white/5 hover:border-[#ff5722] hover:text-white text-gray-300 text-xs font-semibold transition-all"
