@@ -74,7 +74,7 @@ const Home = () => {
 
                 <div className="flex items-center gap-2 pl-1">
                   <a
-                    href="https://github.com/TechbyNikhil"
+                    href="https://github.com/nikhilpathak09"
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label="GitHub"
