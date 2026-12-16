@@ -48,7 +48,7 @@ const Footer = () => {
             {/* Social Links */}
             <div className="flex items-center gap-2 pt-2">
               <a
-                href="https://github.com/TechbyNikhil"
+                href="https://github.com/nikhilpathak09"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
