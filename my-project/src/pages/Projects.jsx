@@ -103,8 +103,8 @@ const Projects = () => {
       description:
         "Award-winning IoT hardware-software system developed with Team Guard (Winner of IoT Wars & Top 10 Finalist at Inverthon 2.0). Features real-time sensor telemetry, automated relays, and hardware alerts.",
       tech: ["C/C++", "IoT Sensors", "Microcontrollers", "Automation"],
-      github: "https://github.com/TechbyNikhil",
-      live: "https://github.com/TechbyNikhil",
+      github: "https://github.com/nikhilpathak09",
+      live: "https://github.com/nikhilpathak09",
     },
   ];
 
