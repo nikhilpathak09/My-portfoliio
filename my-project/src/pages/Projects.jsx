@@ -289,7 +289,7 @@ const Projects = () => {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-[#ff5722] hover:bg-[#ff6b35] text-white font-bold text-sm px-7 py-3.5 rounded-full transition-all duration-300 shadow-xl shadow-[#ff5722]/30 hover:scale-105 shrink-0"
           >
-            <FaGithub size={18} /> View @TechbyNikhil on GitHub
+            <FaGithub size={18} /> View @nikhilpathak09 on GitHub
           </a>
         </div>
 
