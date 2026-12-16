@@ -65,7 +65,7 @@ const Navbar = () => {
           {/* Desktop Action Buttons */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="https://github.com/TechbyNikhil"
+              href="https://github.com/nikhilpathak09"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub Profile"
