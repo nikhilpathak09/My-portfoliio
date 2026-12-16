@@ -75,7 +75,7 @@ const Projects = () => {
       description:
         "Curated repository of tested and optimized Java solutions for 60+ LeetCode problems covering Arrays, Strings, Two Pointers, Linked Lists, Binary Trees, and Object-Oriented design principles.",
       tech: ["Java", "Data Structures", "Algorithms", "OOP", "LeetCode"],
-      github: "https://github.com/TechbyNikhil/My-leetcode-solutions",
+      github: "https://github.com/nikhilpathak09/My-leetcode-solutions",
       live: "https://leetcode.com/u/nikhilpathak09/",
     },
     {
