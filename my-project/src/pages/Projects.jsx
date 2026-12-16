@@ -61,7 +61,7 @@ const Projects = () => {
       description:
         "Sleek and responsive web calculator deployed on Vercel with glassmorphism UI, real-time dynamic arithmetic calculations, keyboard listener support, and tactile user feedback.",
       tech: ["HTML5", "CSS3", "JavaScript", "Vercel Deployment"],
-      github: "https://github.com/TechbyNikhil/calculator",
+      github: "https://github.com/nikhilpathak09/calculator",
       live: "https://calculator-nikhil-team6.vercel.app",
     },
     {
