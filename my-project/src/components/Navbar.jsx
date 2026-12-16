@@ -126,7 +126,7 @@ const Navbar = () => {
                   Download Resume <FaArrowDown size={12} />
                 </a>
                 <a
-                  href="https://github.com/TechbyNikhil"
+                  href="https://github.com/nikhilpathak09"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
