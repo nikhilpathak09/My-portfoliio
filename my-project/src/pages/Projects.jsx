@@ -131,7 +131,7 @@ const Projects = () => {
           <p className="text-gray-400 max-w-md text-sm md:text-base leading-relaxed">
             Real repositories and deployed applications from my public GitHub profile (
             <a
-              href="https://github.com/TechbyNikhil"
+              href="https://github.com/nikhilpathak09"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#ff5722] hover:underline font-semibold"
