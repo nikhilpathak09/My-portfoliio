@@ -57,7 +57,7 @@ npm run build
 
 ## 📬 Contact & Socials
 - **Email**: [nikhilpathak0099@gmail.com](mailto:nikhilpathak0099@gmail.com)
-- **GitHub**: [github.com/TechbyNikhil](https://github.com/nikhilpathak09)
+- **GitHub**: [github.com/nikhilpathak09](https://github.com/nikhilpathak09)
 - **LinkedIn**: [linkedin.com/in/nikhilpathak09](https://www.linkedin.com/in/nikhilpathak09/)
 - **LeetCode**: [leetcode.com/u/nikhilpathak09/](https://leetcode.com/u/nikhilpathak09/)
 - **Location**: Bareilly, Uttar Pradesh, India
