@@ -10,12 +10,12 @@ A high-performance personal portfolio website built with **React**, **Vite**, an
 - **Real Event Photos**: Features real photos of Nikhil at the **AWS Builder Center: Future Builders Connect** developer event.
 - **Core Tech Stack Ribbon**: Visual showcase of core skills (React, Java, JavaScript, Tailwind, AWS, Vite, Git, LeetCode).
 - **"Behind the Code" About Section**: Detailed profile, educational background at Invertis University, and quantitative impact stats (60+ LeetCode solved, 10+ projects, IoT Wars Winner, Inverthon 2.0 Top 10).
-- **Interactive Projects Showcase**: Showcasing real public repositories from [@TechbyNikhil](https://github.com/TechbyNikhil) with live pictures, GitHub links, and Vercel deployments:
-  - **SpendWise**: Modern Financial Dashboard & Expense Tracker ([Live Demo](https://smart-expanse-tracker-orcin.vercel.app) • [GitHub](https://github.com/TechbyNikhil/smart-expanse-tracker))
-  - **ShopSphere**: Full-Stack E-Commerce Platform ([GitHub](https://github.com/TechbyNikhil/E-Commerce-ShopSphere))
-  - **Modern Web Calculator**: Tactile Glassmorphism Calculator ([Live Demo](https://calculator-nikhil-team6.vercel.app) • [GitHub](https://github.com/TechbyNikhil/calculator))
-  - **LeetCode Solutions**: 60+ Tested DSA Solutions in Java ([LeetCode Profile](https://leetcode.com/u/nikhilpathak09/) • [GitHub](https://github.com/TechbyNikhil/My-leetcode-solutions))
-  - **JavaScript Lab Suite**: 15+ Advanced Interactive Lab Modules ([GitHub](https://github.com/TechbyNikhil/JavaScript-assignment))
+- **Interactive Projects Showcase**: Showcasing real public repositories from [@nikhilpathak09](https://github.com/nikhilpathak09) with live pictures, GitHub links, and Vercel deployments:
+  - **SpendWise**: Modern Financial Dashboard & Expense Tracker ([Live Demo](https://smart-expanse-tracker-orcin.vercel.app) • [GitHub](https://github.com/nikhilpathak09/smart-expanse-tracker))
+  - **ShopSphere**: Full-Stack E-Commerce Platform ([GitHub](https://github.com/nikhilpathak09/E-Commerce-ShopSphere))
+  - **Modern Web Calculator**: Tactile Glassmorphism Calculator ([Live Demo](https://calculator-nikhil-team6.vercel.app) • [GitHub](https://github.com/nikhilpathak09/calculator))
+  - **LeetCode Solutions**: 60+ Tested DSA Solutions in Java ([LeetCode Profile](https://leetcode.com/u/nikhilpathak09/) • [GitHub](https://github.com/nikhilpathak09/My-leetcode-solutions))
+  - **JavaScript Lab Suite**: 15+ Advanced Interactive Lab Modules ([GitHub](https://github.com/nikhilpathak09/JavaScript-assignment))
   - **Smart IoT Security & Automation**: Winner of IoT Wars & Top 10 Inverthon Finalist
 - **Milestones & Achievements**: Detailed timeline of competitions, awards, and cloud immersions.
 - **Contact & Connect**: Direct contact card with one-click copy-to-clipboard email, live phone, location, and social links (GitHub, LinkedIn, LeetCode, X/Twitter, Instagram)...
@@ -57,7 +57,7 @@ npm run build
 
 ## 📬 Contact & Socials
 - **Email**: [nikhilpathak0099@gmail.com](mailto:nikhilpathak0099@gmail.com)
-- **GitHub**: [github.com/TechbyNikhil](https://github.com/TechbyNikhil)
+- **GitHub**: [github.com/TechbyNikhil](https://github.com/nikhilpathak09)
 - **LinkedIn**: [linkedin.com/in/nikhilpathak09](https://www.linkedin.com/in/nikhilpathak09/)
 - **LeetCode**: [leetcode.com/u/nikhilpathak09/](https://leetcode.com/u/nikhilpathak09/)
 - **Location**: Bareilly, Uttar Pradesh, India
