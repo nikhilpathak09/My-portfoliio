@@ -33,7 +33,7 @@ const Projects = () => {
       description:
         "Comprehensive personal financial dashboard and expense tracker built with React 18, Tailwind CSS, and Recharts. Features dynamic cash-flow area charts, category donut analytics, monthly budget progress bars, and full localStorage persistence.",
       tech: ["React 18", "Vite", "Tailwind CSS", "Recharts", "LocalStorage"],
-      github: "https://github.com/TechbyNikhil/smart-expanse-tracker",
+      github: "https://github.com/nikhilpathak09/smart-expanse-tracker",
       live: "https://smart-expanse-tracker-orcin.vercel.app",
     },
     {
