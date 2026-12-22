@@ -8,7 +8,7 @@ A high-performance personal portfolio website built with **React**, **Vite**, an
 - **Design Inspiration**: Fiery radiant orange gradient hero, sleek dark obsidian cards, and modern rounded pill architecture.
 - **Hero Section**: Showcasing Nikhil Pathak as a Computer Science student and Full Stack Developer with live availability badge, floating achievement badges, and interactive CTAs.
 - **Real Event Photos**: Features real photos of Nikhil at the **AWS Builder Center: Future Builders Connect** developer event.
-- **Core Tech Stack Ribbon**: Visual showcase of core skills (React, Java, JavaScript, Tailwind, AWS, Vite, Git, LeetCode).
+- **Core Tech Stack Ribbon**: Visual showcase of core skills (React, Java, JavaScript, Tailwind, AWS, Vite, Git, LeetCode). 
 - **"Behind the Code" About Section**: Detailed profile, educational background at Invertis University, and quantitative impact stats (60+ LeetCode solved, 10+ projects, IoT Wars Winner, Inverthon 2.0 Top 10).
 - **Interactive Projects Showcase**: Showcasing real public repositories from [@nikhilpathak09](https://github.com/nikhilpathak09) with live pictures, GitHub links, and Vercel deployments:
   - **SpendWise**: Modern Financial Dashboard & Expense Tracker ([Live Demo](https://smart-expanse-tracker-orcin.vercel.app) • [GitHub](https://github.com/nikhilpathak09/smart-expanse-tracker))
