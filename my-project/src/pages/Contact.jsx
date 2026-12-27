@@ -87,7 +87,7 @@ const Contact = () => {
           </p>
         </div>
 
-        {/* Contact Content Grid */}
+        {/* Contact Content  Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Left Column: Direct Info Card with Glowing Accents */}
