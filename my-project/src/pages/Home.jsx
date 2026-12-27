@@ -151,7 +151,7 @@ const Home = () => {
 
                 {/* Floating Badge 3: LeetCode */}
                 <div className="absolute bottom-20 -left-6 hidden sm:flex bg-[#0e1017]/95 border border-white/20 backdrop-blur-xl px-3.5 py-2 rounded-2xl shadow-xl items-center gap-2">
-                  <span className="text-amber-400 font-black text-sm">60+</span>
+                  <span className="text-amber-400 font-black text-sm">100+</span>
                   <span className="text-gray-300 text-xs font-medium">LeetCode Solved</span>
                 </div>
 
