@@ -13,7 +13,7 @@ const Home = () => {
   return (
     <section id="home" className="pt-24 md:pt-28 pb-8 px-3 md:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
-        {/* Grand Hero Card with fiery orange radiant background matching reference design */}
+        {/* Grand Hero Card with fiery orange radiant  background matching reference design */}
         <div className="relative overflow-hidden rounded-[2.5rem] md:rounded-[3.5rem] fiery-hero-gradient px-6 md:px-12 lg:px-16 pt-12 md:pt-16 pb-14 md:pb-20 text-white shadow-2xl shadow-orange-950/60 border border-orange-500/20">
           
           {/* Ambient luminous glow overlay */}
