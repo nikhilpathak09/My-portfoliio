@@ -16,6 +16,8 @@ import { SiLeetcode } from "react-icons/si";
 const Contact = () => {
   const [copied, setCopied] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -29,11 +31,42 @@ const Contact = () => {
     setTimeout(() => setCopied(false), 2500);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) return;
-    // Simulate sending
-    setSubmitted(true);
+    if (isSubmitting) return;
+
+    setIsSubmitting(true);
+    setSubmitError("");
+
+    try {
+      const payload = new FormData();
+      payload.append("access_key", "57a8f273-a421-4d9f-bd89-701be809077f");
+      payload.append("name", formData.name.trim());
+      payload.append("email", formData.email.trim());
+      payload.append("subject", formData.subject);
+      payload.append("message", formData.message.trim());
+      payload.append("from_name", "Nikhil Pathak Portfolio");
+      payload.append("replyto", formData.email.trim());
+
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: payload,
+      });
+
+      const data = await response.json();
+
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || "Your message could not be sent. Please try again.");
+      }
+
+      setSubmitted(true);
+    } catch (error) {
+      setSubmitError(
+        error.message || "Something went wrong. Please try again or email me directly."
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -224,6 +257,7 @@ const Contact = () => {
                 <button
                   onClick={() => {
                     setSubmitted(false);
+                    setSubmitError("");
                     setFormData({ name: "", email: "", subject: "Internship / Opportunity", message: "" });
                   }}
                   className="px-6 py-2.5 rounded-full bg-white text-black font-semibold text-xs hover:bg-orange-100 transition-colors cursor-pointer"
@@ -301,12 +335,20 @@ const Contact = () => {
                   ></textarea>
                 </div>
 
+                {submitError && (
+                  <p role="alert" className="text-sm text-red-400" aria-live="polite">
+                    {submitError}
+                  </p>
+                )}
+
                 {/* Submit button */}
                 <button
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2 bg-[#ff5722] hover:bg-[#ff6b35] text-white font-bold text-sm py-4 rounded-2xl transition-all duration-300 shadow-xl shadow-[#ff5722]/30 hover:shadow-2xl hover:shadow-[#ff5722]/50 hover:-translate-y-0.5 cursor-pointer"
+                  disabled={isSubmitting}
+                  className="w-full inline-flex items-center justify-center gap-2 bg-[#ff5722] hover:bg-[#ff6b35] disabled:opacity-60 disabled:cursor-not-allowed text-white font-bold text-sm py-4 rounded-2xl transition-all duration-300 shadow-xl shadow-[#ff5722]/30 hover:shadow-2xl hover:shadow-[#ff5722]/50 hover:-translate-y-0.5 cursor-pointer"
                 >
-                  Send Message <FaArrowRight size={13} />
+                  {isSubmitting ? "Sending..." : "Send Message"}
+                  {!isSubmitting && <FaArrowRight size={13} />}
                 </button>
               </form>
             )}
