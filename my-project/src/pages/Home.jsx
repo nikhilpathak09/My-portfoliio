@@ -1,5 +1,5 @@
 import heroImage from "../assets/nikhil-hero.jpg";
-import { FaArrowRight, FaArrowDown, FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaArrowRight, FaArrowDown, FaGithub, FaLinkedinIn, FaInstagram } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 
 const Home = () => {
@@ -98,8 +98,17 @@ const Home = () => {
                     aria-label="LeetCode"
                     className="w-11 h-11 rounded-full bg-black/30 hover:bg-black/60 border border-white/20 flex items-center justify-center text-white hover:text-amber-400 transition-colors"
                   >
+                    <FaInstagram size={17} />
+                  {/* </a>
+                  <a
+                    href="https://www.instagram.com/hey.itsnikhil"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram"
+                    className="w-11 h-11 rounded-full bg-black/30 hover:bg-black/60 border border-white/20 flex items-center justify-center text-white hover:text-amber-400 transition-colors"
+                  >
                     <SiLeetcode size={17} />
-                  </a>
+                  </a> */}
                 </div>
               </div>
             </div>
