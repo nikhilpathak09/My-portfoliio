@@ -39,7 +39,7 @@ const About = () => {
   return (
     <section id="about" className="py-20 px-4 md:px-8">
       <div className="max-w-7xl mx-auto space-y-16">
-        
+
         {/* Top Header matching reference photo 1's "Behind the Designs" layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-6 space-y-4">
@@ -55,11 +55,11 @@ const About = () => {
           <div className="lg:col-span-6 space-y-5 lg:pt-8">
             <p className="text-gray-300 text-base md:text-lg leading-relaxed">
               I'm Nikhil Pathak, a B.Tech Computer Science Engineering student
-  at Invertis University, passionate about software engineering and
-  full-stack web development. I build responsive and user-friendly
-  web applications using React, JavaScript and Tailwind CSS.
-  I also practice Data Structures and Algorithms in Java while
-  exploring cybersecurity, cloud computing and AWS technologies.
+              at Invertis University, passionate about software engineering and
+              full-stack web development. I build responsive and user-friendly
+              web applications using React, JavaScript and Tailwind CSS.
+              I also practice Data Structures and Algorithms in Java while
+              exploring cybersecurity, cloud computing and AWS technologies.
             </p>
             <p className="text-gray-400 text-sm md:text-base leading-relaxed">
               Whether architecting a full-stack e-commerce platform like ShopSphere, engineering a real-time financial dashboard like SpendWise, designing an award-winning IoT prototype, or solving algorithms in Java, I approach every challenge with curiosity, persistence, and attention to detail.
@@ -97,7 +97,7 @@ const About = () => {
 
         {/* Bento Grid: Photo + Story + Education Details */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          
+
           {/* Left: AWS Builder Center Outdoor Photo Card */}
           <div className="lg:col-span-5 relative rounded-3xl overflow-hidden border border-white/10 bg-[#11131a] min-h-[420px] group shadow-2xl">
             <img
