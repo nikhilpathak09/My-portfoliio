@@ -37,7 +37,11 @@ const About = () => {
   ];
 
   return (
-    <section id="about" className="py-20 px-4 md:px-8">
+    <section
+      id="about"
+      aria-labelledby="about-heading"
+      className="py-20 px-4 md:px-8"
+    >
       <div className="max-w-7xl mx-auto space-y-16">
 
         {/* Top Header matching reference photo 1's "Behind the Designs" layout */}
