@@ -62,11 +62,11 @@ const About = () => {
               exploring cybersecurity, cloud computing and AWS technologies.
             </p>
             <p className="text-gray-400 text-sm md:text-base leading-relaxed">
-             My work includes projects like ShopSphere, a full-stack e-commerce
-  platform, along with other software development projects.
-  I'm also proud of winning IoT Wars and being a Top 10 finalist
-  at Inverthon 2.0 with Team Guard. I enjoy turning ideas into
-  practical solutions through coding, collaboration and continuous learning.
+              My work includes projects like ShopSphere, a full-stack e-commerce
+              platform, along with other software development projects.
+              I'm also proud of winning IoT Wars and being a Top 10 finalist
+              at Inverthon 2.0 . I enjoy turning ideas into
+              practical solutions through coding, collaboration and continuous learning.
             </p>
             <div className="pt-2">
               <a
