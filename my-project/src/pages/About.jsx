@@ -113,7 +113,9 @@ const About = () => {
           <div className="lg:col-span-5 relative rounded-3xl overflow-hidden border border-white/10 bg-[#11131a] min-h-[420px] group shadow-2xl">
             <img
               src={aboutPhoto}
-              alt="Nikhil Pathak at AWS Builder Center"
+              alt="Nikhil Pathak attending AWS Builder Center Future Builders Connect"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover object-[center_35%] group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
