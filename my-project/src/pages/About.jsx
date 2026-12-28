@@ -54,7 +54,12 @@ const About = () => {
 
           <div className="lg:col-span-6 space-y-5 lg:pt-8">
             <p className="text-gray-300 text-base md:text-lg leading-relaxed">
-              I'm Nikhil Pathak, a 2nd year B.Tech Computer Science student at Invertis University. I specialize in building responsive frontend applications with React and Tailwind, solving challenging Data Structure problems in Java, and exploring cloud infrastructures like AWS.
+              I'm Nikhil Pathak, a B.Tech Computer Science Engineering student
+  at Invertis University, passionate about software engineering and
+  full-stack web development. I build responsive and user-friendly
+  web applications using React, JavaScript and Tailwind CSS.
+  I also practice Data Structures and Algorithms in Java while
+  exploring cybersecurity, cloud computing and AWS technologies.
             </p>
             <p className="text-gray-400 text-sm md:text-base leading-relaxed">
               Whether architecting a full-stack e-commerce platform like ShopSphere, engineering a real-time financial dashboard like SpendWise, designing an award-winning IoT prototype, or solving algorithms in Java, I approach every challenge with curiosity, persistence, and attention to detail.
