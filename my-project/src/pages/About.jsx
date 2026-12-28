@@ -51,7 +51,10 @@ const About = () => {
               <span className="w-2 h-2 rounded-full bg-[#ff5722]"></span>
               Behind the Code
             </div>
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.05]">
+            <h2
+              id="about-heading"
+              className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.05]"
+            >
               Shaping Experiences That Make Technology <span className="text-[#ff5722]">Simpler.</span>
             </h2>
           </div>
