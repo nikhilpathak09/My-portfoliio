@@ -3,7 +3,7 @@ import { FaGraduationCap, FaTrophy, FaCode, FaShieldHalved, FaArrowRight } from 
 
 const About = () => {
   const stats = [
-    { label: "LeetCode Solved", value: "60+", sub: "DSA & Problem Solving" },
+    { label: "LeetCode Solved", value: "100+", sub: "DSA & Problem Solving" },
     { label: "Projects Completed", value: "10+", sub: "Web, Games & Apps" },
     { label: "IoT Wars Competition", value: "1st", sub: "University Champion" },
     { label: "Inverthon 2.0", value: "Top 10", sub: "Finalist (Team Guard)" },
