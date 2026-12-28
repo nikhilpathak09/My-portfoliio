@@ -1,5 +1,5 @@
 import heroImage from "../assets/nikhil-hero.jpg";
-import { FaArrowRight, FaArrowDown, FaGithub, FaLinkedinIn, FaInstagram } from "react-icons/fa6";
+import { FaArrowRight, FaArrowDown, FaGithub, FaLinkedinIn } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 
 const Home = () => {
