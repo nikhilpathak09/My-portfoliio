@@ -11,7 +11,11 @@ const Home = () => {
   ];
 
   return (
-    <section id="home" className="pt-24 md:pt-28 pb-8 px-3 md:px-6 lg:px-8">
+    <section
+      id="home"
+      aria-labelledby="hero-title"
+      className="pt-24 md:pt-28 pb-8 px-3 md:px-6 lg:px-8"
+    >
       <div className="max-w-7xl mx-auto">
         {/* Grand Hero Card with fiery orange radiant  background matching reference design */}
         <div className="relative overflow-hidden rounded-[2.5rem] md:rounded-[3.5rem] fiery-hero-gradient px-6 md:px-12 lg:px-16 pt-12 md:pt-16 pb-14 md:pb-20 text-white shadow-2xl shadow-orange-950/60 border border-orange-500/20">
@@ -42,7 +46,10 @@ const Home = () => {
                 <p className="text-orange-200 font-semibold text-lg md:text-xl tracking-tight">
                   Hey, I'm Nikhil Pathak
                 </p>
-                <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.95] text-white">
+                <h1
+                  id="hero-title"
+                  className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[0.95] text-white"
+                >
                   Full Stack
                   <span className="block text-white/95 mt-1">
                     Developer<span className="text-orange-300">.</span>
@@ -51,7 +58,11 @@ const Home = () => {
               </div>
 
               <p className="text-orange-100/90 text-base md:text-xl max-w-xl font-normal leading-relaxed">
-                Computer Science student crafting modern web experiences, building scalable software, and solving real-world challenges through code.
+                I'm a B.Tech Computer Science Engineering student at Invertis
+                University and a Full Stack Developer passionate about building
+                modern web applications using React, JavaScript and Tailwind CSS.
+                I also enjoy solving DSA problems and exploring cybersecurity
+                and cloud technologies.
               </p>
 
               {/* CTAs */}
@@ -117,6 +128,7 @@ const Home = () => {
                     <img
                       src={heroImage}
                       alt="Nikhil Pathak at AWS Builder Center"
+                      fetchPriority="high"
                       className="w-full h-full object-cover object-[center_20%] scale-105 hover:scale-110 transition-transform duration-700"
                     />
 
