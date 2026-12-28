@@ -15,7 +15,7 @@ const Home = () => {
       <div className="max-w-7xl mx-auto">
         {/* Grand Hero Card with fiery orange radiant  background matching reference design */}
         <div className="relative overflow-hidden rounded-[2.5rem] md:rounded-[3.5rem] fiery-hero-gradient px-6 md:px-12 lg:px-16 pt-12 md:pt-16 pb-14 md:pb-20 text-white shadow-2xl shadow-orange-950/60 border border-orange-500/20">
-          
+
           {/* Ambient luminous glow overlay */}
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-orange-400/30 via-orange-500/10 to-transparent blur-3xl pointer-events-none"></div>
 
@@ -35,7 +35,7 @@ const Home = () => {
 
           {/* Hero Main Grid */}
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-            
+
             {/* Left Column: Big Bold Statement */}
             <div className="lg:col-span-7 space-y-6">
               <div className="space-y-1">
@@ -98,7 +98,8 @@ const Home = () => {
                     aria-label="LeetCode"
                     className="w-11 h-11 rounded-full bg-black/30 hover:bg-black/60 border border-white/20 flex items-center justify-center text-white hover:text-amber-400 transition-colors"
                   >
-                    <FaInstagram size={17} />
+                    <SiLeetcode size={17} />
+                  </a>
                 </div>
               </div>
             </div>
@@ -106,7 +107,7 @@ const Home = () => {
             {/* Right Column: Centered Visual Portrait with Ambient Light & Floating Badges */}
             <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
               <div className="relative w-[300px] sm:w-[360px] md:w-[400px]">
-                
+
                 {/* Glow ring */}
                 <div className="absolute inset-0 bg-gradient-to-tr from-orange-500 via-amber-400 to-red-500 rounded-3xl blur-2xl opacity-60 animate-pulse"></div>
 
@@ -118,7 +119,7 @@ const Home = () => {
                       alt="Nikhil Pathak at AWS Builder Center"
                       className="w-full h-full object-cover object-[center_20%] scale-105 hover:scale-110 transition-transform duration-700"
                     />
-                    
+
                     {/* Inner gradient vignette */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent"></div>
 
