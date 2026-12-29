@@ -37,7 +37,7 @@ const Skills = () => {
       borderColor: "border-amber-500/30",
       skills: [
         { name: "Java", level: "Advanced", icon: <FaJava className="text-[#EA2D2E]" /> },
-        { name: "Data Structures & Algorithms", level: "Active (60+ LeetCode)", icon: <SiLeetcode className="text-[#FFA116]" /> },
+        { name: "Data Structures & Algorithms", level: "Active (100+ LeetCode)", icon: <SiLeetcode className="text-[#FFA116]" /> },
         { name: "OOP Principles", level: "Advanced", icon: <FaBrain className="text-[#A78BFA]" /> },
         { name: "C Programming", level: "Intermediate", icon: <SiC className="text-[#A8B9CC]" /> },
         { name: "Problem Solving", level: "Active", icon: <FaTerminal className="text-[#10B981]" /> },
