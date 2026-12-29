@@ -282,7 +282,9 @@ const Contact = () => {
                     </label>
                     <input
                       id="name"
+                      name="name"
                       type="text"
+                      autoComplete="name"
                       required
                       placeholder="e.g. Sarah Jenkins"
                       value={formData.name}
@@ -298,7 +300,9 @@ const Contact = () => {
                     </label>
                     <input
                       id="email"
+                      name="email"
                       type="email"
+                      autoComplete="email"
                       required
                       placeholder="sarah@company.com"
                       value={formData.email}
@@ -315,6 +319,7 @@ const Contact = () => {
                   </label>
                   <select
                     id="subject"
+                    name="subject"
                     value={formData.subject}
                     onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                     className="w-full px-4 py-3.5 rounded-2xl bg-[#141620] border border-white/10 text-white text-sm focus:outline-none focus:border-[#ff5722] focus:ring-2 focus:ring-[#ff5722]/20 transition-all"
