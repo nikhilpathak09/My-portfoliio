@@ -83,7 +83,10 @@ const Contact = () => {
             <span className="w-2 h-2 rounded-full bg-[#ff5722]"></span>
             Get In Touch
           </div>
-          <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none">
+          <h2
+            id="contact-heading"
+            className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none"
+          >
             Let's Build Something <span className="text-[#ff5722]">Together.</span>
           </h2>
           <p className="text-gray-400 text-sm md:text-base leading-relaxed">
