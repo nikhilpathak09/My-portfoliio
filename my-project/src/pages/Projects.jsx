@@ -194,9 +194,10 @@ const Projects = () => {
                 <div className="relative aspect-[16/10] overflow-hidden bg-black/30">
                   <img
                     src={project.image}
-                    alt={project.title}
+                    alt={`${project.title} project preview`}
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#11131a] via-transparent to-transparent opacity-60"></div>
 
