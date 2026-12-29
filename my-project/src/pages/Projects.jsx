@@ -154,6 +154,8 @@ const Projects = () => {
           {categories.map((cat) => (
             <button
               key={cat}
+              type="button"
+              aria-pressed={activeFilter === cat}
               onClick={() => setActiveFilter(cat)}
               className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${activeFilter === cat
                 ? "bg-[#ff5722] text-white shadow-lg shadow-[#ff5722]/30"
@@ -282,7 +284,7 @@ const Projects = () => {
               Explore Open Source & Commits
             </span>
             <h3 className="text-2xl md:text-3xl font-black text-white">
-              Want to see all 12+ repositories?
+              Explore My GitHub Repositories
             </h3>
             <p className="text-gray-400 text-sm max-w-xl">
               Visit my GitHub profile to explore active contributions, lab assignments, solved algorithms, and web applications.
