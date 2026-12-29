@@ -81,9 +81,13 @@ const Skills = () => {
   ];
 
   return (
-    <section id="skills" className="py-20 px-4 md:px-8">
+    <section
+      id="skills"
+      aria-labelledby="skills-heading"
+      className="py-20 px-4 md:px-8"
+    >
       <div className="max-w-7xl mx-auto space-y-16">
-        
+
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="space-y-4">
