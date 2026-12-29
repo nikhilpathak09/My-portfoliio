@@ -103,7 +103,10 @@ const Skills = () => {
             </h2>
           </div>
           <p className="text-gray-400 max-w-md text-sm md:text-base leading-relaxed">
-            A comprehensive overview of programming languages, frameworks, cloud tools, and core computer science competencies.
+            My technical skills include Java, C, JavaScript, React.js,
+            HTML, CSS, Tailwind CSS, Git, GitHub and AWS.
+            I also practice Data Structures and Algorithms, explore
+            cybersecurity, and build responsive full-stack web applications.
           </p>
         </div>
 
