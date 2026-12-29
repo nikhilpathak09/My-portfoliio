@@ -70,9 +70,13 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-20 px-4 md:px-8">
+    <section
+      id="contact"
+      aria-labelledby="contact-heading"
+      className="py-20 px-4 md:px-8"
+    >
       <div className="max-w-7xl mx-auto space-y-16">
-        
+
         {/* Header */}
         <div className="space-y-4 max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#ff5722]/15 border border-[#ff5722]/30 text-[#ff5722] text-xs font-bold uppercase tracking-wider">
@@ -89,10 +93,10 @@ const Contact = () => {
 
         {/* Contact Content  Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
+
           {/* Left Column: Direct Info Card with Glowing Accents */}
           <div className="lg:col-span-5 p-8 sm:p-10 rounded-3xl bg-[#11131a] border border-white/10 space-y-8 shadow-2xl relative overflow-hidden">
-            
+
             {/* Luminous accent corner */}
             <div className="absolute -top-24 -right-24 w-52 h-52 bg-[#ff5722]/20 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -110,7 +114,7 @@ const Contact = () => {
 
             {/* Contact details */}
             <div className="space-y-4">
-              
+
               {/* Email */}
               <div className="p-4 rounded-2xl bg-white/[0.03] border border-white/5 flex items-center justify-between gap-3 group">
                 <div className="flex items-center gap-3.5 min-w-0">
