@@ -73,7 +73,7 @@ const Projects = () => {
       image: leetcodeImg,
       isLive: true,
       description:
-        "Curated repository of tested and optimized Java solutions for 60+ LeetCode problems covering Arrays, Strings, Two Pointers, Linked Lists, Binary Trees, and Object-Oriented design principles.",
+        "A curated repository of Java solutions for 100+ LeetCode problems covering Arrays, Strings, Two Pointers, Linked Lists, Binary Trees, and Object-Oriented Programming concepts.",
       tech: ["Java", "Data Structures", "Algorithms", "OOP", "LeetCode"],
       github: "https://github.com/nikhilpathak09/My-leetcode-solutions",
       live: "https://leetcode.com/u/nikhilpathak09/",
