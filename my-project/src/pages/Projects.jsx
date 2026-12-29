@@ -128,7 +128,10 @@ const Projects = () => {
               <span className="w-2 h-2 rounded-full bg-[#ff5722]"></span>
               Original GitHub Projects
             </div>
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none">
+            <h2
+              id="projects-heading"
+              className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none"
+            >
               Featured <span className="text-[#ff5722]">Projects.</span>
             </h2>
           </div>
@@ -153,8 +156,8 @@ const Projects = () => {
               key={cat}
               onClick={() => setActiveFilter(cat)}
               className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${activeFilter === cat
-                  ? "bg-[#ff5722] text-white shadow-lg shadow-[#ff5722]/30"
-                  : "bg-white/[0.04] text-gray-400 hover:text-white hover:bg-white/[0.08] border border-white/5"
+                ? "bg-[#ff5722] text-white shadow-lg shadow-[#ff5722]/30"
+                : "bg-white/[0.04] text-gray-400 hover:text-white hover:bg-white/[0.08] border border-white/5"
                 }`}
             >
               {cat}
@@ -252,8 +255,8 @@ const Projects = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200 ${project.isLive
-                          ? "bg-[#ff5722] hover:bg-[#ff6b35] text-white shadow-md shadow-[#ff5722]/30"
-                          : "bg-white/[0.05] hover:bg-white/15 text-gray-200 border border-white/10"
+                        ? "bg-[#ff5722] hover:bg-[#ff6b35] text-white shadow-md shadow-[#ff5722]/30"
+                        : "bg-white/[0.05] hover:bg-white/15 text-gray-200 border border-white/10"
                         }`}
                       title={project.isLive ? "View Live Deployment" : "View Project Details"}
                     >
