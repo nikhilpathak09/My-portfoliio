@@ -69,7 +69,7 @@ const Projects = () => {
       title: "LeetCode Solutions Repository",
       repoName: "My-leetcode-solutions",
       category: "DSA & Problem Solving",
-      badge: "60+ Solved ☕",
+      badge: "100+ Solved ☕",
       image: leetcodeImg,
       isLive: true,
       description:
