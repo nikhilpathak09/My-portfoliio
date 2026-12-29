@@ -114,9 +114,13 @@ const Projects = () => {
       : projects.filter((p) => p.category === activeFilter);
 
   return (
-    <section id="projects" className="py-20 px-4 md:px-8">
+    <section
+      id="projects"
+      aria-labelledby="projects-heading"
+      className="py-20 px-4 md:px-8"
+    >
       <div className="max-w-7xl mx-auto space-y-12">
-        
+
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div className="space-y-4">
@@ -148,11 +152,10 @@ const Projects = () => {
             <button
               key={cat}
               onClick={() => setActiveFilter(cat)}
-              className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${
-                activeFilter === cat
+              className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${activeFilter === cat
                   ? "bg-[#ff5722] text-white shadow-lg shadow-[#ff5722]/30"
                   : "bg-white/[0.04] text-gray-400 hover:text-white hover:bg-white/[0.08] border border-white/5"
-              }`}
+                }`}
             >
               {cat}
             </button>
@@ -248,11 +251,10 @@ const Projects = () => {
                       href={project.live}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200 ${
-                        project.isLive
+                      className={`inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200 ${project.isLive
                           ? "bg-[#ff5722] hover:bg-[#ff6b35] text-white shadow-md shadow-[#ff5722]/30"
                           : "bg-white/[0.05] hover:bg-white/15 text-gray-200 border border-white/10"
-                      }`}
+                        }`}
                       title={project.isLive ? "View Live Deployment" : "View Project Details"}
                     >
                       <span>{project.isLive ? "Live Demo" : "Explore"}</span>
