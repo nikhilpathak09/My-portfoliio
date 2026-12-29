@@ -95,7 +95,10 @@ const Skills = () => {
               <span className="w-2 h-2 rounded-full bg-[#ff5722]"></span>
               Technical Capabilities
             </div>
-            <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none">
+            <h2
+              id="skills-heading"
+              className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-none"
+            >
               What I <span className="text-[#ff5722]">Build</span> With.
             </h2>
           </div>
