@@ -251,8 +251,11 @@ const Contact = () => {
             </div>
 
             {submitted ? (
-              <div className="p-8 rounded-2xl bg-[#ff5722]/10 border border-[#ff5722]/30 text-center space-y-4 animate-in fade-in">
-                <div className="w-14 h-14 rounded-full bg-[#ff5722] flex items-center justify-center text-white mx-auto text-2xl shadow-lg shadow-[#ff5722]/30">
+              <div
+                role="status"
+                aria-live="polite"
+                className="p-8 rounded-2xl bg-[#ff5722]/10 border border-[#ff5722]/30 text-center space-y-4 animate-in fade-in"
+              >                <div className="w-14 h-14 rounded-full bg-[#ff5722] flex items-center justify-center text-white mx-auto text-2xl shadow-lg shadow-[#ff5722]/30">
                   <FaCheck />
                 </div>
                 <h4 className="text-xl font-bold text-white">
