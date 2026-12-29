@@ -136,6 +136,7 @@ const Contact = () => {
                 </div>
 
                 <button
+                  type="button"
                   onClick={handleCopyEmail}
                   className="px-3 py-1.5 rounded-lg bg-white/[0.06] hover:bg-[#ff5722] text-xs font-semibold text-gray-300 hover:text-white transition-all flex items-center gap-1.5 shrink-0 cursor-pointer"
                   title="Copy email to clipboard"
