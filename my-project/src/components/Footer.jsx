@@ -26,10 +26,10 @@ const Footer = () => {
   return (
     <footer className="bg-[#0b0c10] border-t border-white/5 pt-16 pb-8 px-4 md:px-8 text-white">
       <div className="max-w-7xl mx-auto space-y-12">
-        
+
         {/* Main Footer Row */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start justify-between">
-          
+
           {/* Brand Info */}
           <div className="md:col-span-5 space-y-4">
             <a href="#home" className="flex items-center gap-2.5 group">
@@ -96,7 +96,10 @@ const Footer = () => {
           </div>
 
           {/* Quick Navigation Links */}
-          <div className="md:col-span-3 space-y-3">
+          <nav
+            aria-label="Footer navigation"
+            className="md:col-span-3 space-y-3"
+          >
             <p className="text-xs font-bold uppercase tracking-wider text-[#ff5722]">
               Quick Navigation
             </p>
@@ -111,7 +114,7 @@ const Footer = () => {
                 </a>
               ))}
             </div>
-          </div>
+          </nav>
 
           {/* Direct Connect & Resume */}
           <div className="md:col-span-4 space-y-3">
