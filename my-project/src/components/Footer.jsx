@@ -154,7 +154,9 @@ const Footer = () => {
           </p>
 
           <button
+            type="button"
             onClick={scrollToTop}
+            aria-label="Back to top"
             className="inline-flex items-center gap-2 text-gray-400 hover:text-white transition-colors cursor-pointer group"
           >
             <span>Back to top</span>
